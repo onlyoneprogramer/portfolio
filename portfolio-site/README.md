@@ -1,34 +1,30 @@
 # Portfolio Website
 
-Static, responsive bilingual portfolio website built with HTML, CSS, and vanilla JavaScript.
+Static, responsive Korean/English portfolio website built with HTML, CSS, and vanilla JavaScript.
 
 ## Preview locally
-
 Open `index.html` in a browser, or serve this directory with any static web server.
 
 ## Deploy to Vercel
-
 1. Import this repository into Vercel.
-2. Set the **Root Directory** to `portfolio-site`.
-3. Leave the Framework Preset as **Other**.
+2. Set **Root Directory** to `portfolio-site`.
+3. Set Framework Preset to **Other**.
 4. Leave Build Command empty.
 5. Set Output Directory to `.`.
 6. Deploy.
 
-If you already have a Vercel project connected to this repository, update its Root Directory to `portfolio-site` so the portfolio is served instead of the existing ActiNova site.
+If an existing Vercel project is connected to this repository, change its Root Directory to `portfolio-site`. This portfolio is separate from the ActiNova site repository.
 
 ## Structure
-
-- `index.html` — page content and metadata
-- `assets/css/style.css` — responsive dark theme and visual system
+- `index.html` — portfolio landing page
+- `assets/css/style.css` — responsive dark visual system
 - `assets/js/main.js` — language toggle and mobile navigation
 
+## Content source
+The canonical project and profile documents are stored in the repository's `docs/` directory:
+- `docs/profile/` — profile, skills, career
+- `docs/projects/` — project case studies
+- `docs/engineering/` — engineering principles
+
 ## Content policy
-
-Project descriptions intentionally distinguish research/design, proof-of-concept work, and application development. Replace or expand any project detail only after confirming the exact implementation scope and evidence. Company-owned MES/SRM details and confidential security engagements are not disclosed here.
-
-## Customization
-
-- Update the hero identity and contact destinations in `index.html`.
-- Korean and English strings use `data-ko` and `data-en` attributes.
-- Colors and typography are defined as CSS variables in `assets/css/style.css`.
+Project descriptions distinguish implemented code, proof-of-concept work, architecture/design documents, and future plans. Performance figures are omitted unless supported by evidence. Confidential employer, customer, security engagement, and internal system details are excluded.
